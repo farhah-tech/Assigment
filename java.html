@@ -244,7 +244,27 @@ console.log(movieJSON)
 // console.log(object.age);
 // console.log(object.country);
 
+// Q2 
+let jsonString = '{"name":"Sara","age":25,"country":"Kenya"}';
 
+let person = JSON.parse(jsonString);
+
+console.log("Name:", person.name);
+console.log("Age:", person.age);
+console.log("Country:", person.country);
+
+// Q3
+const weather = {
+    temperature: 32,
+    humidity: "70%",
+    condition: "Sunny"
+};
+
+let weatherJSON = JSON.stringify(weather);
+
+let weatherObj = JSON.parse(weatherJSON);
+
+console.log(weatherObj);
 
     </script>
 </body>
