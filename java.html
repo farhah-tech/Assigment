@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let card={
+        //     brand: "toyota",
+        //     model: "corolla",
+        //     year: "2020"
+        // }
+        // console.log(card)
+//         function Onlineshop(productName,price,instock){
+//             this.productName=productName;
+//             this.price=price;
+//             this.instock=instock;
+            
+//         }
+// product1=new("moos",10,true)
+// console.log(product1)
+
+// class BankAccount{
+//     constructor(accountNumber,ownerName,balance){
+//         this.accountNumber=accountNumber;
+//         this.ownerName=ownerName;
+//         this.balance=balance;
+//         this.deposit=function(){
+//             let money=parseInt(prompt("enter amount to deposit for",this.ownerName));
+//             this.balance=money
+//         }
+    
+//     }
+// }
+// customer1=new BankAccount("Ac11","omar hassan","300");
+// console.log(customer1.accountNumber)
+// console.log(customer1.ownerName)
+// console.log(customer1.balance)
+// console.log(customer1.deposit)
+
+// customer2=new BankAccount("AC112","FARHAAN","100")
+
+// console.log(customer2)
+// 1 creating Object using object liters
+
+// Q:1 studentobject
+let student={
+    name:"amina",
+    age:"20",
+    course:"data science"
+}
+console.log(student);
+
+// Q;2 car Object
+let car={
+    brand:"toyota",
+    model:"carolla",
+    year:"2020"
+}
+console.log(car)
+
+// Q3: mobile phone object
+let phone={
+    company:"samsung",
+    Storage:"128gb",
+    bettery:"85%"
+}
+console.log(phone)
+
+// 2creating Object using constructor function
+
+// Q1: employee constructor
+function employee(name,salary,role){
+    this.name=name;
+    this.salary=salary;
+    this.role=role;
+}
+emp1= new employee('khaalid',"500","manager")
+console.log(emp1)
+
+// Q2:product constructor
+function Onlineshop(productName,price,instock){
+    this.productName=productName;
+    this.price=price;
+    this.instock=instock;
+}
+product1=new Onlineshop('lapto','1200','true')
+console.log(product1)
+
+// Q3: book construtor
+function book(title,outhor,pages){
+    this.title=title;
+    this.outhor=outhor;
+    this.pages=pages;
+}
+book1=new book('java scribt basics','john doe','255')
+console.log(book1)
+
+// 3creatin Object using ES6 class
+// Q1: teacher class
+class teacher{
+    constructor(name,subject,experience){
+        this.name=name;
+        this.subject=subject;
+        this.experience=experience;
+    }
+}
+t1=new teacher('fatima','math','5');
+console.log(t1);
+// Q2; bankAccount class
+class bankAccount{
+    constructor(accountnumber,ownername,blance){
+        this.accountnumber=accountnumber;
+        this.ownername=ownername;
+        this.blance=blance;
+    }
+}
+acc1=new bankAccount('ac12435','farhaan','3000');
+console.log(acc1)
+
+// Q3 animalclass
+class animal{
+    constructor(type,color,age){
+        this.type=type;
+        this.color=color;
+        this.age=age;
+    }
+    
+}
+an1=new animal('cat','white','27');
+console.log(an1)
+
+// 4Accesing and updating elemnts 
+
+// Q 1; laptop objects
+let laptop={
+    brand:'dell',
+    ram:'8gb',
+    price:'700'
+}
+console.log('brand:',laptop.brand);
+laptop.ram='16 gb';
+console.log('updated:',laptop)
+
+// Q2; user profile
+let user={
+    username:'ali2025',
+    email:'ali@examle.com',
+    age:'22',
+}
+console.log('old email:',user.email);
+user.email='alli.new@example.com';
+console.log('updated:',user);
+
+// Q3 hotel room
+let room={
+    roomnumber:'105',
+    price:50,
+    type:'single',
+}
+console.log(room)
+room.price=40;
+console.log('updated:',room)
+
+// 5 adding new element dot and bracker 
+// Q1;car Object 
+let car1={
+    brand:'honda',
+    model:'civic',
+    year:2019,
+
+}
+car1.owner='omar';
+car1['last-sevice-date']='2025-1-1';
+console.log(car1)
+// Q2; student Object
+
+let student1={
+    name:'maryama',
+    grade:'A',
+    schol:'afbaro academy',
+}
+student1.age=18;
+student1['favorite-subject']='physics';
+console.log(student1)
+
+// Q3; shop item
+let item={
+    itemname:'milk',
+    price:2,
+    category:'food',
+}
+item.quantity=30
+item['discount-percentage']=10;
+console.log(item)
+
+// 6looping throught object
+// Q1;  menu object;
+let menu={
+    burger: 5,
+    pizza: 8,
+    juice: 3,
+}
+for(let item in menu){
+    console.log(item+':=='+menu[item]);
+}
+// Q2 city information
+let city={
+    poplutation:50000,
+    mayor:'hassan',
+    area: '200 sq km'
+}
+for (let key in city){
+    console.log(key+'   =  '+city[key])
+}
+// Q3 classroom schelude
+let schelude={
+    Math: '8:00 AM',
+    english:'10:00 AM',
+    science:'1:00 PM'
+
+}
+for (let subject in schelude){
+    console.log(subject,'=', schelude[subject]);
+}
+// 7 JHSON convert
+// Q1 movie JSON
+
+let movie={
+    title:'insception',
+    duration:'2h 30m',
+    rating: 9
+
+}
+let movieJSON=JSON.stringify(movie);
+console.log(movieJSON)
+
+// Q2 JSON Object
+// let jsonstr={'name':'sara','age':'25','country':'kenya'};
+// let object=jsonstr.parse(jsonstr);
+// console.log(object.name);
+// console.log(object.age);
+// console.log(object.country);
+
+
+
+    </script>
+</body>
+</html>
